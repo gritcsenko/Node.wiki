@@ -1,5 +1,5 @@
 Welcome to the Node wiki!
 
 Water mass calculation
-http://planetcalc.ru/2167/
-http://planetcalc.ru/2161/
+http://planetcalc.com/2167/?language_select=en
+http://planetcalc.com/2161/?language_select=en
