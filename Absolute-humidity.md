@@ -28,7 +28,7 @@ water molar mass is
 
 ![](http://planetcalc.com/cgi-bin/mimetex.cgi?M=18.01528[\\frac{g}{mol}]=18015.28[\\frac{g}{kmol}])
 
-and we've got
+and we've got specific gas constant for water vapour 
 
 ![](http://planetcalc.com/cgi-bin/mimetex.cgi?R_v=\\frac{R}{M}=0.46152265188218[\\frac{J}{gK}])
 
