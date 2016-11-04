@@ -6,7 +6,7 @@ The ratio of the actual amount of water vapour in the air to the amount it could
 ###Absolute humidity
 The mass of water vapour in a unit volume of air. It is a measure of the actual water vapour content of the air.
 
-![](http://planetcalc.com/cgi-bin/mimetex.cgi?AH=\frac{m_v}{V})
+![](http://planetcalc.com/cgi-bin/mimetex.cgi?AH=\\frac{m_v}{V})
 
 From relative humidity and saturation vapour pressure we can find actual vapour pressure.
 
