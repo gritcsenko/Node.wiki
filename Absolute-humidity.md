@@ -32,4 +32,8 @@ and we've got specific gas constant for water vapour
 
 ![](http://planetcalc.com/cgi-bin/mimetex.cgi?R_v=\\frac{R}{M}=0.46152265188218[\\frac{J}{gK}])
 
+Thus we can express mass to volume ratio as 
+
+![](http://planetcalc.com/cgi-bin/mimetex.cgi?\\frac{m}{V}=\\frac{e}{R_vT})
+
 [Online calculator](http://planetcalc.com/2167/?language_select=en)
