@@ -31,3 +31,5 @@ water molar mass is
 and we've got
 
 ![](http://planetcalc.com/cgi-bin/mimetex.cgi?R_v=\\frac{R}{M}=0.46152265188218[\\frac{J}{gK}])
+
+[Online calculator](http://planetcalc.com/2167/?language_select=en)
