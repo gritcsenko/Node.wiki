@@ -24,7 +24,7 @@ In our case this is
 
 ![](http://planetcalc.com/cgi-bin/mimetex.cgi?eV=mR_vT)
 
-where
+water molar mass is
 
 ![](http://planetcalc.com/cgi-bin/mimetex.cgi?M=18.01528[\\frac{g}{mol}]=18015.28[\\frac{g}{kmol}])
 
