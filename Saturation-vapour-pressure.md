@@ -2,6 +2,7 @@ So, saturation vapour pressure in the pure phase is
 ![saturation vapour pressure in the pure phase](http://planetcalc.com/cgi-bin/mimetex.cgi?e_w(t)=6.112 \\cdot e^{\\frac{17.62t}{243.12+t}})
 
 where t measured in Celsius and pressure in hPa
+
 Saturation vapour pressure of moist air is 
 ![Saturation vapour pressure of moist air](http://planetcalc.com/cgi-bin/mimetex.cgi?{e_w}^{'}(p,t)=f(p) \\cdot e_w(t))
 
