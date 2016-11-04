@@ -8,7 +8,9 @@ where pressure function ![pressure function](http://planetcalc.com/cgi-bin/mimet
 
 ![pressure function](http://planetcalc.com/cgi-bin/mimetex.cgi?f(p)=1.0016+3.15\\cdot10^{-6}p-0.074\\cdot p^{-1})
 
-Units of temperature are degrees centigrade and units of pressure are hectopascals (hPa). 1 hectopascal = 100 pascals.
+Units of temperature are degrees centigrade and units of pressure are hectopascals (hPa).
+
+1 hectopascal = 100 pascals.
 
 
 [Online calculator](http://planetcalc.com/2161/?language_select=en)
