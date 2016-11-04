@@ -34,6 +34,6 @@ and we've got specific gas constant for water vapour
 
 Thus we can express mass to volume ratio as 
 
-![](http://planetcalc.com/cgi-bin/mimetex.cgi?\\frac{m}{V}=\\frac{e}{R_vT})
+![](http://planetcalc.com/cgi-bin/mimetex.cgi?\\frac{e}{R_vT}=\\frac{m}{V}=AH)
 
 [Online calculator](http://planetcalc.com/2167/?language_select=en)
