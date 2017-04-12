@@ -1,10 +1,10 @@
 
-###Relative humidity (RH)
+### Relative humidity (RH)
 The ratio of the actual amount of water vapour in the air to the amount it could hold when saturated expressed as a percentage or the ratio of the actual vapour pressure to the saturation vapour pressure expressed as a percentage.
 
 ![](http://planetcalc.com/cgi-bin/mimetex.cgi?RH=100 \\cdot \\frac{e}{e_w})
 
-###Absolute humidity
+### Absolute humidity
 The mass of water vapour in a unit volume of air. It is a measure of the actual water vapour content of the air.
 
 ![](http://planetcalc.com/cgi-bin/mimetex.cgi?AH=\\frac{m_v}{V})
