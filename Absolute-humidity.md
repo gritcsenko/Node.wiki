@@ -2,20 +2,20 @@
 ### Relative humidity (RH)
 The ratio of the actual amount of water vapour in the air to the amount it could hold when saturated expressed as a percentage or the ratio of the actual vapour pressure to the saturation vapour pressure expressed as a percentage.
 
-![](http://planetcalc.com/cgi-bin/mimetex.cgi?RH=100\\cdot\\frac{e}{e_w})
+![RH=100 \cdot \frac{e}{e_w}](http://planetcalc.com/cgi-bin/mimetex.cgi?RH%3D100%20%5Ccdot%20%5Cfrac%7Be%7D%7Be_w%7D)
 
 ### Absolute humidity
 The mass of water vapour in a unit volume of air. It is a measure of the actual water vapour content of the air.
 
-![](http://planetcalc.com/cgi-bin/mimetex.cgi?AH=\\frac{m_v}{V})
+![AH=\frac{m_v}{V}](http://planetcalc.com/cgi-bin/mimetex.cgi?AH%3D%5Cfrac%7Bm_v%7D%7BV%7D)
 
 From relative humidity and saturation vapour pressure we can find actual vapour pressure.
 
-![](http://planetcalc.com/cgi-bin/mimetex.cgi?e=e_w\\frac{RH}{100})
+![e= e_w \frac{RH}{100}](http://planetcalc.com/cgi-bin/mimetex.cgi?e%3D%20e_w%20%5Cfrac%7BRH%7D%7B100%7D)
 
 Then we can use the general law of perfect gases
 
-![](http://planetcalc.com/cgi-bin/mimetex.cgi?PV=\\frac{m}{M}RT)
+![PV=\frac{m}{M}RT](http://planetcalc.com/cgi-bin/mimetex.cgi?PV%3D%5Cfrac%7Bm%7D%7BM%7DRT)
 
 where
 
@@ -23,7 +23,7 @@ where
 
 In our case this is
 
-![](http://planetcalc.com/cgi-bin/mimetex.cgi?eV=mR_vT)
+![eV=mR_vT](http://planetcalc.com/cgi-bin/mimetex.cgi?eV%3DmR_vT)
 
 water molar mass is
 
