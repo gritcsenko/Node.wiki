@@ -1,3 +1,4 @@
+
 ###Relative humidity (RH)
 The ratio of the actual amount of water vapour in the air to the amount it could hold when saturated expressed as a percentage or the ratio of the actual vapour pressure to the saturation vapour pressure expressed as a percentage.
 
@@ -37,3 +38,5 @@ Thus we can express mass to volume ratio as
 ![](http://planetcalc.com/cgi-bin/mimetex.cgi?\\frac{e}{R_vT}=\\frac{m}{V}=AH)
 
 [Online calculator](http://planetcalc.com/2167/?language_select=en)
+
+[Article about absolute humidity](https://carnotcycle.wordpress.com/2012/08/04/how-to-convert-relative-humidity-to-absolute-humidity/)
