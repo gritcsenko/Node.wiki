@@ -1,6 +1,6 @@
 So, saturation vapour pressure in the pure phase is
  
-![saturation vapour pressure in the pure phase](http://planetcalc.com/cgi-bin/mimetex.cgi?e_w(t)=6.112\\cdot e^{\\frac{17.625t}{243.04+t}})
+![saturation vapour pressure in the pure phase](http://planetcalc.com/cgi-bin/mimetex.cgi?e_w(t)=6.112\\cdote^{\\frac{17.625t}{243.04+t}})
 
 where t measured in Celsius and pressure in hPa [Source](https://en.wikipedia.org/wiki/Clausius%E2%80%93Clapeyron_relation#Meteorology_and_climatology)
 
